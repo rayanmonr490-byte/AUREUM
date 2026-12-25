@@ -36,14 +36,14 @@ body{
         }
         .long-titr{
             position: absolute;
-             top: 44%;
+             top: 40%;
             left: 22%;
             width: 40%;
             z-index: 6;
             text-align: left;
         }
         .long-titr h1 {
-            font-size: 162px;
+            font-size: 46px;
 
             color: #f4dfb8;
 
@@ -54,7 +54,7 @@ body{
             font-weight: bold;
         }
         .long-titr h3 {
-            font-size: 80px;
+            font-size: 24px;
 
             color: #e8dcc7;
 
@@ -83,7 +83,7 @@ body{
             box-shadow: 0 0 100px rgba(247, 220, 153, 0.5);
         }
         .box-link h3{
-            font-size: 66px;
+            font-size: 20px;
             color: #171411;
             line-height: 1.8;
             margin-top: 0%;
@@ -113,12 +113,12 @@ body{
             text-align: left;
         }
         .text h1{
-            font-size: 166px;
+            font-size: 48px;
             color: #e8dcc7;
             letter-spacing: 4px;
         }
         .text h3{
-            font-size: 80px;
+            font-size: 20px;
             color: #e8dcc7;
             letter-spacing: 1px;
             line-height: 3;
@@ -138,7 +138,7 @@ body{
             opacity: 60%;
         }
         .smallart-box h3{
-            font-size: 66px;
+            font-size: 20px;
             color: #171411;
             line-height: 1.8;
             margin-top: 0%;
@@ -163,12 +163,12 @@ body{
         }
         .text-box3{
             position:absolute ;
-            font-size: 80px;
+            font-size: 24px;
             color: #e8dcc7;
             line-height:1.5 ;
         }
         .text-box3 h3{
-        font-size: 80px;
+        font-size: 15px;
             color: #e8dcc7;
             letter-spacing: 1px;
             line-height: 3;
@@ -186,7 +186,7 @@ body{
             opacity: 60%;
         }
         .small-box3 h3{
-            font-size: 66px;
+            font-size: 20px;
             color: #171411;
             line-height: 1.8;
             margin-top: 0%;
